@@ -1,0 +1,9 @@
+{
+    "events": [
+        {
+            "check_interval_minutes": 30,
+            "name": "2026 Spirit Sports Pittsburgh Nationals",
+            "results_url": "https://tv.varsity.com/events/14592256/results"
+        }
+    ]
+}

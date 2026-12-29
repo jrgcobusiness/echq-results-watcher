@@ -1,0 +1,99 @@
+# QA handoff — 2026 Spirit Sports Pittsburgh Nationals
+
+- Source (official): https://tv.varsity.com/events/14592256/results
+- Fetched: 2026-12-29T20:41:18Z (mode: direct)
+- Rows extracted: 83 across 43 division-rounds
+- QA status: **unverified** — every row must be checked against the
+  official source above before publication. Held, not guessed.
+
+## Division-rounds in this handoff
+
+- CheerAbilities / CheerABILITIES - Novice / Prelims
+- Level 1 / L1 Junior / Finals
+- Level 1 / L1 Junior / Prelims
+- Level 1 / L1 Mini / Finals
+- Level 1 / L1 Mini / Prelims
+- Level 1 / L1 Youth / Finals
+- Level 1 / L1 Youth / Prelims
+- Level 2 / L2 Junior / Finals
+- Level 2 / L2 Junior / Prelims
+- Level 2 / L2 Junior - Flex / Finals
+- Level 2 / L2 Junior - Flex / Prelims
+- Level 2 / L2 Senior / Finals
+- Level 2 / L2 Senior / Prelims
+- Level 2 / L2 Youth - Flex / Finals
+- Level 2 / L2 Youth - Flex / Prelims
+- Level 3 / L3 Junior / Finals
+- Level 3 / L3 Junior / Prelims
+- Level 3 / L3 Junior - Flex / Finals
+- Level 3 / L3 Junior - Flex / Prelims
+- Level 3 / L3 Youth / Finals
+- Level 3 / L3 Youth / Prelims
+- Level 4 / L4 Senior / Finals
+- Level 4 / L4 Senior / Prelims
+- Level 4.2 / L4.2 Senior / Finals
+- Level 4.2 / L4.2 Senior / Prelims
+- Level 5 / L5 Junior / Finals
+- Level 5 / L5 Junior / Prelims
+- Level 6 / L6 Exhibition (Cheer) / Finals
+- Level 6 / L6 Senior - XSmall / Finals
+- Level 6 / L6 Senior - XSmall / Prelims
+- Novice / L1 Mini - Novice - Restrictions / Finals
+- Novice / L1 Tiny - Novice - Restrictions / Finals
+- Novice / L1 Youth - Novice - Restrictions / Finals
+- Prep / L1.1 Junior - PREP / Finals
+- Prep / L1.1 Mini - PREP / Finals
+- Prep / L1.1 Tiny - PREP / Finals
+- Prep / L1.1 Youth - PREP / Finals
+- Prep / L2.1 Junior - PREP / Finals
+- Prep / L2.1 Youth - PREP / Finals
+- Prep / L2.2 Junior - PREP / Finals
+- Prep / L3.2 Senior - PREP / Finals
+- Rec / L2.1 - Rec Performance Elite - 11-18Y / Finals
+- Rec / L3 - Rec Performance Advanced - 12Y / Finals
+
+## Top score per division-round (spot-check targets)
+
+- CheerABILITIES - Novice (Prelims): CTA Highflyers Shining Stars — 20.5833
+- L1 Junior (Finals): Pennsylvania All-Stars Icons — 94.2218
+- L1 Junior (Prelims): Pennsylvania All-Stars Icons — 94.2218
+- L1 Mini (Finals): XCA Cadets — 98.1453
+- L1 Mini (Prelims): XCA Cadets — 98.1453
+- L1 Youth (Finals): CTA Highflyers Jetsetters — 94.4165
+- L1 Youth (Prelims): CTA Highflyers Jetsetters — 94.4165
+- L2 Junior (Finals): Superior Athletics Junior Heat — 94.2209
+- L2 Junior (Prelims): Superior Athletics Junior Heat — 94.2209
+- L2 Junior - Flex (Finals): Red Elite Cheerleading Temper — 96.8792
+- L2 Junior - Flex (Prelims): Red Elite Cheerleading Temper — 96.8792
+- L2 Senior (Finals): Superior Athletics Senior Smoke — 94.5875
+- L2 Senior (Prelims): Superior Athletics Senior Smoke — 94.5875
+- L2 Youth - Flex (Finals): Red Elite Cheerleading Surge — 96.7833
+- L2 Youth - Flex (Prelims): Red Elite Cheerleading Surge — 96.7833
+- L3 Junior (Finals): Dream Allstars Vivid — 91.9125
+- L3 Junior (Prelims): Dream Allstars Vivid — 91.9125
+- L3 Junior - Flex (Finals): Top Gun All Stars Code Black — 97.6667
+- L3 Junior - Flex (Prelims): Top Gun All Stars Code Black — 97.6667
+- L3 Youth (Finals): Top Gun All Stars Sassy Guns — 96.3208
+- L3 Youth (Prelims): Top Gun All Stars Sassy Guns — 96.3208
+- L4 Senior (Finals): Top Gun All Stars Divas — 98.6333
+- L4 Senior (Prelims): Top Gun All Stars Divas — 98.6333
+- L4.2 Senior (Finals): Top Gun All Stars Hot Shots — 95.0125
+- L4.2 Senior (Prelims): Top Gun All Stars Hot Shots — 95.0125
+- L5 Junior (Finals): Top Gun All Stars Black Smack — 98.375
+- L5 Junior (Prelims): Top Gun All Stars Black Smack — 98.375
+- L6 Exhibition (Cheer) (Finals): Top Gun All Stars Supermodels — 95.25
+- L6 Senior - XSmall (Finals): Top Gun All Stars Cheetah Girls — 94.6583
+- L6 Senior - XSmall (Prelims): Top Gun All Stars Cheetah Girls — 94.6583
+- L1 Mini - Novice - Restrictions (Finals): 3E Storm — 90.5556
+- L1 Tiny - Novice - Restrictions (Finals): Red Elite Cheerleading Tide — 88.0
+- L1 Youth - Novice - Restrictions (Finals): Rain Athletics Sky — 92.2222
+- L1.1 Junior - PREP (Finals): Rain Athletics Splash — 94.8235
+- L1.1 Mini - PREP (Finals): CTA Highflyers Mini Mach — 95.2157
+- L1.1 Tiny - PREP (Finals): Rain Athletics Baby Blue — 94.5098
+- L1.1 Youth - PREP (Finals): Pittsburgh Pride All Stars Prime Cats — 95.3725
+- L2.1 Junior - PREP (Finals): CTA Highflyers Blue Angels — 94.9804
+- L2.1 Youth - PREP (Finals): Top Gun All Stars Dazzle Jags — 93.2549
+- L2.2 Junior - PREP (Finals): Top Gun All Stars Jag Swag — 96.0
+- L3.2 Senior - PREP (Finals): Top Gun All Stars Major Jags — 94.5735
+- L2.1 - Rec Performance Elite - 11-18Y (Finals): Cold Wave Athletics Avalanche — 82.8833
+- L3 - Rec Performance Advanced - 12Y (Finals): Hopewell Youth Football League Mighty Queens — 79.15
